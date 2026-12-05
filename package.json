@@ -1,0 +1,13 @@
+{
+  "name": "smart-episode-guard",
+  "version": "0.1.0",
+  "description": "Smart Episode Guard Stremio/Nuvio Addon MVP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
